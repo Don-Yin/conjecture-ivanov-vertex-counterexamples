@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+version: '1.0.0'
+date-released: '2026-11-28'
+doi: 10.5281/zenodo.24637820
+title: 'The vertex bound for primitive polytopes: counterexamples in high dimensions'
+authors:
+  - family-names: Don
+license: Apache-2.0
+repository-code: 'https://github.com/Don-Yin/conjecture-ivanov-vertex-counterexamples'
+message: >-
+  Please cite this version and credit the sources in docs/proof.md.
+  Apache-2.0 applies to the original code and CC-BY-4.0 to the original
+  text and graphics, including the animation. Third-party terms are unchanged.
+abstract: >-
+  An explicit primitive polytope in dimension twelve has 22 facets and 4,352 vertices, compared with 4,096 for the cube.
+  In every dimension d at least twelve, the construction has (d+5) times 2^(d-4) vertices, more than the cube.
+  In dimension eleven it gives 2,048 vertices without being an affine cube.
+  Lean checks primitivity of the defining halfspace systems and their exact extreme-point counts.
+  These examples contradict the corresponding parts of the vertex conjecture in section 1.4 of Illuminating Primitive Polytopes; the illumination theorem is unaffected.
+  No claim is made about the least failing dimension or priority.
+keywords:
+  - Lean 4
+  - formal verification
+  - convex geometry
+  - primitive polytopes
+  - vertex counts

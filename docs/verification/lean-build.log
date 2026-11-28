@@ -1,0 +1,56 @@
+✔ [8706/8718] Built IvanovVertices.StaircaseGeometry (30s)
+✔ [8707/8718] Built IvanovVertices.Basic (3.5s)
+✔ [8708/8718] Built IvanovVertices.StaircaseCorners (4.3s)
+⚠ [8709/8718] Built IvanovVertices.LineIncidence (3.8s)
+warning: IvanovVertices/LineIncidence.lean:76:8: automatically included section variable(s) unused in theorem `_private.IvanovVertices.LineIncidence.0.IvanovVertices.rank_sum`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: IvanovVertices/LineIncidence.lean:100:8: automatically included section variable(s) unused in theorem `_private.IvanovVertices.LineIncidence.0.IvanovVertices.zeros_sub`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8710/8718] Built IvanovVertices.PairCorners (3.8s)
+✔ [8711/8718] Built IvanovVertices.IncidenceBudget (5.7s)
+✔ [8712/8718] Built IvanovVertices.PlaneBound (4.2s)
+✔ [8713/8718] Built IvanovVertices.StaircaseUpper (4.3s)
+ℹ [8714/8718] Built IvanovVertices.IvanovCounterexample (3.9s)
+info: IvanovVertices/IvanovCounterexample.lean:56:0: 'IvanovVertices.planeBaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/IvanovCounterexample.lean:57:0: 'IvanovVertices.Staircase.elevenWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/IvanovCounterexample.lean:58:0: 'IvanovVertices.Staircase.twelveWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/IvanovCounterexample.lean:59:0: 'IvanovVertices.Staircase.not_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8715/8718] Built IvanovVertices.FamilyStaircase (3.9s)
+info: IvanovVertices/FamilyStaircase.lean:241:0: 'IvanovVertices.Staircase.familyExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/FamilyStaircase.lean:242:0: 'IvanovVertices.Staircase.familyNotCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/FamilyStaircase.lean:243:0: 'IvanovVertices.Staircase.everyDimension_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8716/8718] Built IvanovVertices.FamilyProducts (3.9s)
+info: IvanovVertices/FamilyProducts.lean:105:0: 'IvanovVertices.Staircase.repeatedPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/FamilyProducts.lean:106:0: 'IvanovVertices.Staircase.repeatedVertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/FamilyProducts.lean:107:0: 'IvanovVertices.Staircase.power33Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices/FamilyProducts.lean:108:0: 'IvanovVertices.Staircase.power33Exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8717/8718] Built IvanovVertices (3.4s)
+info: IvanovVertices.lean:19:0: 'IvanovVertices.Staircase.elevenWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:21:0: 'IvanovVertices.Staircase.twelveWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:22:0: 'IvanovVertices.Staircase.not_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:24:0: 'IvanovVertices.Staircase.familyExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:25:0: 'IvanovVertices.Staircase.familyNotCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:26:0: 'IvanovVertices.Staircase.everyDimension_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:28:0: 'IvanovVertices.Staircase.repeatedPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:29:0: 'IvanovVertices.Staircase.repeatedVertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:30:0: 'IvanovVertices.Staircase.power33Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:31:0: 'IvanovVertices.Staircase.power33Exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:33:0: 'IvanovVertices.Staircase.staircasePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:34:0: 'IvanovVertices.Staircase.table_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:35:0: 'IvanovVertices.Staircase.staircase_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:36:0: 'IvanovVertices.Staircase.notCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:37:0: 'IvanovVertices.planeBaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:38:0: 'IvanovVertices.budgetBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:39:0: 'IvanovVertices.pairExtreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:40:0: 'IvanovVertices.activeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:41:0: 'IvanovVertices.pointCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IvanovVertices.lean:42:0: 'IvanovVertices.lineCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8718 jobs).

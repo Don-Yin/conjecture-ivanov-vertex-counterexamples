@@ -1,0 +1,25 @@
+Local verification run
+
+date (UTC):   2026-11-28T22:46:37Z
+platform:     macOS 27.2.1, arm64
+lean:         Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lake:         Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+mathlib:      0df444a360eaa60ab8c11dca51a86af692955474 (tag v4.33.1), as pinned in lean/lake-manifest.json
+threads:      LEAN_NUM_THREADS=1
+git:          core.preloadIndex=false, index.threads=1 (set in the environment for the checks Lake runs on the dependency checkouts)
+
+Setup: a fresh copy of lean/ containing only the files listed in sources.sha256.
+The dependency packages at the pinned revisions, with their compiled Mathlib cache, were
+provided from a local copy in place of `lake exe cache get`. No build product of this
+project existed before the run.
+
+Commands, run in lean/:
+  lake build                                exit 0, 97 s     -> lean-build.log     (8718 jobs, 12 project modules built)
+  lake env lean IvanovVertices.lean         exit 0, 4 s      -> axioms.log         (20 of 20 lines list exactly propext, Classical.choice, Quot.sound)
+  lake env leanchecker -v IvanovVertices    exit 0, 48 s     -> kernel-replay.log  (12 modules replayed)
+
+Run in the repository root:
+  shasum -a 256 -c docs/verification/sources.sha256      15 of 15 OK
+  the pattern of source-scan.log, given the 12 .lean files by name      no match
+
+lean/lake-manifest.json was byte-identical before and after the build.

@@ -1,0 +1,4 @@
+$ grep -rnEw 'sorry|admit|native_decide|axiom|unsafe|opaque|partial|implemented_by|extern|reduceBool|ofReduceBool' \
+  lean/IvanovVertices.lean lean/IvanovVertices
+$ case $? in 0) echo "match found"; false ;; 1) echo "no match" ;; *) echo "scan failed"; false ;; esac
+no match

@@ -1,0 +1,17 @@
+{
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "apache-2.0",
+  "title": "The vertex bound for primitive polytopes: counterexamples in high dimensions",
+  "creators": [{"name": "Don"}],
+  "description": "An explicit primitive polytope in dimension twelve has 22 facets and 4,352 vertices, compared with 4,096 for the cube. In every dimension d at least twelve, the construction has (d+5) times 2^(d-4) vertices, more than the cube. In dimension eleven it gives 2,048 vertices without being an affine cube. Lean checks primitivity of the defining halfspace systems and their exact extreme-point counts. These examples contradict the corresponding parts of the vertex conjecture in section 1.4 of Illuminating Primitive Polytopes; the illumination theorem is unaffected. No claim is made about the least failing dimension or priority.",
+  "keywords": ["Lean 4", "formal verification", "convex geometry", "primitive polytopes", "vertex counts"],
+  "related_identifiers": [
+    {"relation": "isIdenticalTo", "identifier": "https://github.com/Don-Yin/conjecture-ivanov-vertex-counterexamples/releases/tag/v1.0.0", "scheme": "url"},
+    {"relation": "references", "identifier": "https://arxiv.org/abs/2607.08944v1", "scheme": "url"},
+    {"relation": "references", "identifier": "https://arxiv.org/abs/0909.1050v1", "scheme": "url"},
+    {"relation": "references", "identifier": "https://arxiv.org/abs/1011.0094v3", "scheme": "url"},
+    {"relation": "references", "identifier": "10.5281/zenodo.24627133", "scheme": "doi"}
+  ],
+  "notes": "The construction uses classical facet splitting; see the proof notes for prior work. AI tools assisted with the search and preparation of the Lean proofs. Apache-2.0 applies to Don's original code and CC-BY-4.0 to his original text and graphics, including the animation. Third-party terms are unchanged. See LICENSE and docs/license-audit.md."
+}
