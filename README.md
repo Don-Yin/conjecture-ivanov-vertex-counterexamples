@@ -10,9 +10,9 @@ Both views show the same vertices. Their twelve coordinates determine the rotati
 
 The construction gives more vertices than the cube in every dimension from twelve onward.
 
-Conjecture: [Ivanov, §1.4, conjecture 6](https://arxiv.org/html/2607.08944v1#Thmtheorem6). Cite v1.0.0: [10.5281/zenodo.24637820](https://doi.org/10.5281/zenodo.24637820).
+Conjecture: [Ivanov, §1.4, conjecture 6](https://arxiv.org/html/2607.08944v1#Thmtheorem6). Archived halfspace proof (v1.0.0): [10.5281/zenodo.24637820](https://doi.org/10.5281/zenodo.24637820).
 
-In eleven dimensions, the construction gives 2,048 vertices, as many as the cube, without being an affine cube; Ivanov's illumination theorem is unaffected.
+The [geometric theorem on this branch](lean/IvanovVertices/PolytopeFacets.lean) counts the 22 facets and 4,352 vertices directly, independently of how the inequalities are listed. In eleven dimensions the construction matches the cube's 2,048 vertices without being an affine cube. Ivanov's illumination theorem is unaffected.
 
 | Read more | |
 | --- | --- |

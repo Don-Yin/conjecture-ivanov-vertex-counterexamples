@@ -6,7 +6,11 @@ replaying IvanovVertices.StaircaseCorners
 replaying IvanovVertices.PairCorners
 replaying IvanovVertices.FamilyStaircase
 replaying IvanovVertices.StaircaseUpper
+replaying IvanovVertices.PolytopeFacets
 replaying IvanovVertices.Basic
 replaying IvanovVertices.PlaneBound
 replaying IvanovVertices.IncidenceBudget
+replaying IvanovVertices.FacetGeometry
+replaying IvanovVertices.PolytopeDictionary
+replaying IvanovVertices.FacetExamples
 replaying IvanovVertices.FamilyProducts

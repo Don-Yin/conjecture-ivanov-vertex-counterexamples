@@ -3,10 +3,10 @@ Licenses by material
 Don grants the following licenses only for contributions he has the right to license. The terms apply to different material; they are not a choice between two licenses for the same work.
 
 Software — Apache License, Version 2.0 (Apache-2.0)
-Don's original Lean proof code under lean/ is licensed under Apache-2.0. The full text is in LICENSES/Apache-2.0.txt. Four modules reuse declarations from his six-dimensional package conjecture-ivanov-vertex-bounds-6d v1.0.0, which carries the same license; each of those files names its origin.
+Don's original Lean proof code under lean/, checking code under scripts/, and verification workflow are licensed under Apache-2.0. The full text is in LICENSES/Apache-2.0.txt. Four modules reuse declarations from his six-dimensional package conjecture-ivanov-vertex-bounds-6d v1.0.0, which carries the same license; each of those files names its origin.
 
 Documentation and animation — Creative Commons Attribution 4.0 International (CC-BY-4.0)
-Don's original README and documentation text and the original animation in docs/assets/more-than-a-cube.gif are licensed under CC-BY-4.0. This includes the animation artwork as reproduced in the PNGs in docs/figures/logo/. The full text is in LICENSES/CC-BY-4.0.txt. When sharing licensed material, credit Don, retain the source and license information, and indicate changes.
+Don's original README and documentation text and the original animation in docs/assets/more-than-a-cube.gif are licensed under CC-BY-4.0. This includes the animation artwork as reproduced in the PNGs in docs/figures/logo/ and the original facet-count data in docs/verification/facet-counts.json. The full text is in LICENSES/CC-BY-4.0.txt. When sharing licensed material, credit Don, retain the source and license information, and indicate changes.
 
 Third-party rights
 Illya Ivanov's conjecture and the constructions of Yury Ustinovsky and of A. Bahri, M. Bendersky, F. R. Cohen and S. Gitler are cited sources. Their publications are not licensed by Don. Separately installed dependencies, fonts, third-party artwork and trademarks retain their own terms. The supplied images are raster files, not font software. These notices do not claim exclusive rights in mathematical facts.

@@ -9,6 +9,8 @@ import IvanovVertices.StaircaseUpper
 import IvanovVertices.IvanovCounterexample
 import IvanovVertices.FamilyStaircase
 import IvanovVertices.FamilyProducts
+import IvanovVertices.FacetExamples
+import IvanovVertices.PolytopeFacets
 
 /-! Root of the library. It imports every module, adds no declaration, and reports the
 axioms behind each result. The witnesses are explicit halfspace systems; nothing here
@@ -40,5 +42,17 @@ namespace IvanovVertices.Staircase
 #print axioms activeBasis
 #print axioms pointCap
 #print axioms lineCap
+
+-- Geometric statements independent of a chosen list of inequalities.
+#print axioms primitive_iff
+#print axioms isFacet_iff_rowFace
+#print axioms exposedPoints_cut
+#print axioms twelve_polytope
+#print axioms twelve_hyperplaneVertices
+#print axioms twelve_finrank_facet
+#print axioms supportingHalfspace_iff_affineSpan
+#print axioms twelve_dictionary
+#print axioms everyDimension_intrinsic
+#print axioms repeatedRow_facets
 
 end IvanovVertices.Staircase

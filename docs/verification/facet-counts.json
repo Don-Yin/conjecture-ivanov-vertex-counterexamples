@@ -1,0 +1,18 @@
+[
+  {
+    "dimension": 11,
+    "base_corners": 11,
+    "vertices": 2048,
+    "cube_vertices": 2048,
+    "distinct_row_facets": 20,
+    "affine_dimension_of_each_facet": 10
+  },
+  {
+    "dimension": 12,
+    "base_corners": 12,
+    "vertices": 4352,
+    "cube_vertices": 4096,
+    "distinct_row_facets": 22,
+    "affine_dimension_of_each_facet": 11
+  }
+]
