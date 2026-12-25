@@ -5,7 +5,8 @@ date-released: '2026-11-28'
 doi: 10.5281/zenodo.24637820
 title: 'The vertex bound for primitive polytopes: counterexamples in high dimensions'
 authors:
-  - family-names: Don
+  - family-names: Yin
+    given-names: Don
 license: Apache-2.0
 repository-code: 'https://github.com/Don-Yin/conjecture-ivanov-vertex-counterexamples'
 message: >-

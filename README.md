@@ -18,4 +18,4 @@ The [geometric theorem on this branch](lean/IvanovVertices/PolytopeFacets.lean) 
 | --- | --- |
 | [Statements, proof and prior work](docs/proof.md) | The halfspaces, the count, what is formal and what is not. |
 | [Reproduce the Lean checks](docs/reproduction.md) | Build, [axiom report](docs/verification/axioms.log) and kernel replay, with local receipts. |
-| [Licenses](LICENSE) | Don's code: Apache-2.0; original text and GIF: CC-BY-4.0. [Third-party terms](docs/license-audit.md) are unchanged. |
+| [Licenses](LICENSE) | Don Yin's code: Apache-2.0; original text and GIF: CC-BY-4.0. [Third-party terms](docs/license-audit.md) are unchanged. |

@@ -1,21 +1,21 @@
 # License and attribution audit
 
-The [license by material](../LICENSE) applies [Apache-2.0](../LICENSES/Apache-2.0.txt) to Don's original software and [CC-BY-4.0](../LICENSES/CC-BY-4.0.txt) to his original explanatory text and animation. These are separate scopes, not alternative licenses for the whole package.
+The [license by material](../LICENSE) applies [Apache-2.0](../LICENSES/Apache-2.0.txt) to Don Yin's original software and [CC-BY-4.0](../LICENSES/CC-BY-4.0.txt) to his original explanatory text and animation. These are separate scopes, not alternative licenses for the whole package.
 
 | Material | Coverage |
 | --- | --- |
 | Lean code under `lean/` | Apache-2.0. The proofs start from real halfspaces. No certificate file, generated table or external solver output is involved. |
-| README, [proof notes](proof.md), [reproduction guide](reproduction.md), this audit, [twelve-dimensional animation](assets/more-than-a-cube.gif) | CC-BY-4.0 for Don's original text and rendered illustration, including the animation artwork reused in the [icon](figures/logo/icon.png), [banner](figures/logo/banner.png) and [share image](figures/logo/socialpreview.png). The scene plots the 4,096 vertices of the twelve-dimensional cube and the 4,352 vertices of the staircase with 22 halfspaces, in a projection chosen for the illustration; it is not a figure from a cited paper. |
+| README, [proof notes](proof.md), [reproduction guide](reproduction.md), this audit, [twelve-dimensional animation](assets/more-than-a-cube.gif) | CC-BY-4.0 for Don Yin's original text and rendered illustration, including the animation artwork reused in the [icon](figures/logo/icon.png), [banner](figures/logo/banner.png) and [share image](figures/logo/socialpreview.png). The scene plots the 4,096 vertices of the twelve-dimensional cube and the 4,352 vertices of the staircase with 22 halfspaces, in a projection chosen for the illustration; it is not a figure from a cited paper. |
 | [Exact facet check](../scripts/check-facets.py) and verification workflow | Original checking code: Apache-2.0. The [independently computed count data](verification/facet-counts.json) use CC-BY-4.0. Optional verification with a separately installed Qhull does not redistribute Qhull. |
 | [Verification receipts](verification/) | Output of Lean, Lake and standard command-line tools on the files of this package, recorded as produced. |
 
-When sharing CC-BY-4.0 material, credit Don, retain the source and [license link](https://creativecommons.org/licenses/by/4.0/), and indicate any changes. The animation renderer requests Helvetica for its labels. The GIF and PNGs contain pixels, not font software; the exact fonts used for every glyph and the share-image lettering are not established by those files. The artwork grant does not cover font files, third-party layers or trademarks. Private rendering sources are not part of this package. The package contains no font files or compiled binaries.
+When sharing CC-BY-4.0 material, credit Don Yin, retain the source and [license link](https://creativecommons.org/licenses/by/4.0/), and indicate any changes. The animation renderer requests Helvetica for its labels. The GIF and PNGs contain pixels, not font software; the exact fonts used for every glyph and the share-image lettering are not established by those files. The artwork grant does not cover font files, third-party layers or trademarks. Private rendering sources are not part of this package. The package contains no font files or compiled binaries.
 
 AI tools assisted with the search and preparation of the Lean verification.
 
 ## Origin of the Lean declarations
 
-Four modules reuse declarations from Don's six-dimensional package [conjecture-ivanov-vertex-bounds-6d v1.0.0](https://doi.org/10.5281/zenodo.24627133), licensed there under Apache-2.0. The declarations and their proofs are unchanged. The library prefix is `IvanovVertices` instead of `Primitive6D`, so both libraries can be imported together.
+Four modules reuse declarations from Don Yin's six-dimensional package [conjecture-ivanov-vertex-bounds-6d v1.0.0](https://doi.org/10.5281/zenodo.24627133), licensed there under Apache-2.0. The declarations and their proofs are unchanged. The library prefix is `IvanovVertices` instead of `Primitive6D`, so both libraries can be imported together.
 
 | Module here | Origin in the six-dimensional package | Change |
 | --- | --- | --- |
